@@ -1,0 +1,47 @@
+# ===== General =====
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# ===== Root build artifacts (iOS/Xcode) =====
+/build/
+
+# ===== Server (NestJS) =====
+server/node_modules/
+server/dist/
+server/.env
+server/*.sqlite
+server/*.sqlite3
+server/data.db
+
+# ===== Mobile (Flutter) — faqat yengil/kerakli qism =====
+# Og'ir build va cache papkalari yuklanmasin
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/coverage/
+mobile/**/doc/api/
+mobile/**/ios/Flutter/.last_build_id
+mobile/app.*.symbols
+mobile/app.*.map.json
+
+# Flutter platform build artifacts
+mobile/android/.gradle/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework/
+mobile/ios/Flutter/Flutter.podspec
+mobile/macos/Pods/
+mobile/linux/flutter/ephemeral/
+mobile/windows/flutter/ephemeral/
+
+# IntelliJ / IML
+*.iml
+*.iws
+*.ipr
